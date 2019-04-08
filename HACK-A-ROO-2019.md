@@ -12,7 +12,8 @@ Create a tool that takes a research text file as input and gives back Core and p
 * Implemented a screen where the user would be able to upload a file.
 * Classified the phrases occured in the file uploaded and displayed it back to the user.
 
-### The Python code file :
+### The Python code file : 
+![](https://github.com/karthikdodo/Hackathon-2019/blob/master/Hackathon/Screenshot%202019-04-08%20at%202.59.24%20AM.png)
 
 ### Output files :
 ![](https://github.com/karthikdodo/Hackathon-2019/blob/master/Hackathon/Screenshot%202019-04-08%20at%202.43.58%20AM.png)
