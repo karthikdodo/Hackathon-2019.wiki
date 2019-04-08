@@ -15,6 +15,6 @@ Create a tool that takes a research text file as input and gives back Core and p
 ### The Python code file :
 
 ### Output files :
-https://github.com/karthikdodo/Hackathon-2019/blob/master/Hackathon/Screenshot%202019-04-08%20at%202.43.58%20AM.png
+![](https://github.com/karthikdodo/Hackathon-2019/blob/master/Hackathon/Screenshot%202019-04-08%20at%202.43.58%20AM.png)
 
-https://github.com/karthikdodo/Hackathon-2019/blob/master/Hackathon/Screenshot%202019-04-08%20at%202.46.32%20AM.png
+![](https://github.com/karthikdodo/Hackathon-2019/blob/master/Hackathon/Screenshot%202019-04-08%20at%202.46.32%20AM.png)
